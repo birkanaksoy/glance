@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glance — Support</title>
+<style>
+  :root{--bg:#0a0a0c;--card:#15151a;--text:#f4f4f7;--muted:#9a9aa6;--purple:#B026FF}
+  body{margin:0;background:var(--bg);color:var(--text);
+       font:17px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+  .wrap{max-width:720px;margin:0 auto;padding:60px 22px 80px}
+  h1{font-size:2rem;letter-spacing:-.01em}
+  a{color:var(--purple)} .back{display:inline-block;margin-bottom:24px;color:var(--muted);text-decoration:none}
+  .faq{background:var(--card);border:1px solid #20202a;border-radius:16px;padding:6px 22px;margin:18px 0}
+  details{padding:16px 0;border-bottom:1px solid #20202a} details:last-child{border-bottom:0}
+  summary{cursor:pointer;font-weight:600;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"+ ";color:var(--purple)}
+  details[open] summary::before{content:"– "}
+  .a{color:var(--muted);margin:.6em 0 .2em;padding-left:1.1em}
+  .contact{text-align:center;margin-top:36px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="/glance/">← Glance</a>
+  <h1>Support</h1>
+  <p style="color:var(--muted)">Need help with Glance? Here are the most common questions. Still stuck? Email us anytime.</p>
+
+  <div class="faq">
+    <details open>
+      <summary>How do I set a wallpaper as my watch face?</summary>
+      <p class="a">In Glance, open any wallpaper and tap <b>Save to Photos</b>. Then on your Apple Watch (or the Watch app on iPhone), choose the built-in <b>Photos</b> watch face and pick the wallpaper you saved. watchOS does not allow apps to install custom faces directly, so this is the official path.</p>
+    </details>
+    <details>
+      <summary>What is a Live wallpaper?</summary>
+      <p class="a">A Live wallpaper is saved as a Live Photo that gently animates when you raise your wrist. Save it via the <b>Live</b> button, then select it for the Photos watch face. Live wallpapers are part of Glance Pro.</p>
+    </details>
+    <details>
+      <summary>What does Glance Pro include?</summary>
+      <p class="a">Glance Pro unlocks Live wallpapers, Photo mode (use your own photos), all 24 styles, custom colors and fine-tuning. It's available as a yearly subscription with a 7-day free trial, or a weekly subscription. Many features remain free.</p>
+    </details>
+    <details>
+      <summary>How do I cancel my subscription?</summary>
+      <p class="a">Subscriptions are managed by Apple. On your iPhone open <b>Settings → [your name] → Subscriptions</b>, select Glance, and tap Cancel. You'll keep Pro until the end of the current period.</p>
+    </details>
+    <details>
+      <summary>I restored my purchase but Pro isn't active</summary>
+      <p class="a">Open Glance → Settings → <b>Restore Purchases</b>, and make sure you're signed in with the same Apple Account used to subscribe. If it still doesn't work, email us.</p>
+    </details>
+    <details>
+      <summary>Is my data private?</summary>
+      <p class="a">Yes. Everything is generated on your device. Photos you pick never leave your phone, and Glance has no ads, analytics or tracking. See our <a href="/glance/privacy">Privacy Policy</a>.</p>
+    </details>
+  </div>
+
+  <p class="contact">Still need help? <a href="mailto:abirkan.aksoy@gmail.com">abirkan.aksoy@gmail.com</a></p>
+</div>
+</body>
+</html>
